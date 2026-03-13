@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Harish P | CSE Student & Developer</title>
+  <meta name="description" content="Harish P — B.E. Computer Science student at BIT, passionate about software development, problem-solving, Java, Python, and building real-world applications." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Fira+Code:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <div class="loader-text">Loading Portfolio<span class="dots">...</span></div>
+    </div>
+  </div>
+
+  <!-- Canvas & Background Effects -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="aurora-blur"></div>
+
+  <!-- Scroll Progress Bar -->
+  <div id="scroll-progress"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-logo">HP<span class="dot">.</span></div>
+    <ul class="nav-links" id="nav-links">
+      <li><a href="#hero"         class="nav-link active" data-section="hero">Home</a></li>
+      <li><a href="#about"        class="nav-link" data-section="about">About</a></li>
+      <li><a href="#education"    class="nav-link" data-section="education">Education</a></li>
+      <li><a href="#skills"       class="nav-link" data-section="skills">Skills</a></li>
+      <li><a href="#projects"     class="nav-link" data-section="projects">Projects</a></li>
+
+      <li><a href="#contact"      class="nav-link" data-section="contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- ═══════════════════ HERO ═══════════════════ -->
+  <section id="hero" class="section">
+    <div class="hero-content">
+
+      <div class="hero-badge">
+        <span class="badge-dot"></span>
+        Open to Internships & Collaborations
+      </div>
+
+      <h1 class="hero-name">
+        <span class="name-line" id="name-h">H</span><span class="name-line" id="name-a">A</span><span class="name-line" id="name-r">R</span><span class="name-line" id="name-i">I</span><span class="name-line" id="name-s">S</span><span class="name-line" id="name-h2">H</span>
+        <span class="hero-space"> </span>
+        <span class="name-line accent" id="name-p">P</span>
+      </h1>
+
+      <div class="hero-subtitle">
+        <span class="hero-sub-line">B.E. Computer Science &amp; Engineering</span>
+        <span class="hero-sub-sep">·</span>
+        <span class="hero-sub-line cyan">Banari Amman Institute of Technology</span>
+      </div>
+
+      <div class="hero-chips-wrapper">
+        <div class="hero-chip chip1">💻 Software Developer</div>
+        <div class="hero-chip chip2">☕ Java</div>
+        <div class="hero-chip chip3">🐍 Python</div>
+        <div class="hero-chip chip4">🔥 Firebase</div>
+        <div class="hero-chip chip5">🏆 Problem Solver</div>
+      </div>
+
+      <p class="hero-desc">
+        First-year CSE student at BIT, Sathyamangalam — building real-world applications,
+        sharpening algorithms, and exploring full-stack &amp; mobile development.
+        Eager to contribute, collaborate, and grow in the software industry.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#projects" class="btn btn-primary">
+          <span>View My Work</span>
+          <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">
+          <span>Get In Touch</span>
+        </a>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/harishprakash0506-coder" target="_blank" class="social-icon-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.873.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+        </a>
+        <a href="https://linkedin.com/in/" target="_blank" class="social-icon-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+        </a>
+        <a href="https://leetcode.com/u/XF0uGl302b/" target="_blank" class="social-icon-link" aria-label="LeetCode">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.483 0a1.374 1.374 0 0 0-.961.41L7.116 5.826a1.376 1.376 0 0 0-.447 1.002c0 .323.11.639.31.893l5.09 5.093a1.361 1.361 0 0 0 1.913 0 1.351 1.351 0 0 0 0-1.915l-4.136-4.136 5.602-5.593a1.366 1.366 0 0 0 0-1.934c-.259-.26-.612-.41-.965-.41zM24 13.483a1.374 1.374 0 0 0-.41-.961L18.174 7.116a1.376 1.376 0 0 0-1.002-.447c-.323 0-.639.11-.893.31l-5.093 5.09a1.361 1.361 0 0 0 0 1.913 1.351 1.351 0 0 0 1.915 0l4.136-4.136 5.593 5.602a1.366 1.366 0 0 0 1.934 0c.26-.259.41-.612.41-.965h.001zM0 10.517c0 .353.15.706.41.965l5.417 5.405a1.376 1.376 0 0 0 1.002.447c.323 0 .639-.11.893-.31l5.093-5.09a1.361 1.361 0 0 0 0-1.913 1.351 1.351 0 0 0-1.915 0l-4.136 4.136-5.405-5.417a1.366 1.366 0 0 0-1.934 0 1.374 1.374 0 0 0-.41.961h.001z"/></svg>
+        </a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="stat-item">
+          <div class="stat-number">4</div>
+          <div class="stat-label">Languages</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">3</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">180+</div>
+          <div class="stat-label">Problems Solved</div>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat-item">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Users Impacted</div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="hero-3d-object" id="hero-3d">
+      <div class="cube-container">
+        <div class="cube">
+          <div class="face front"><span>&lt;/&gt;</span></div>
+          <div class="face back"><span>Java</span></div>
+          <div class="face left"><span>DSA</span></div>
+          <div class="face right"><span>Python</span></div>
+          <div class="face top"><span>BIT</span></div>
+          <div class="face bottom"><span>DEV</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scroll-indicator">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ ABOUT ═══════════════════ -->
+  <section id="about" class="section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// 01. ABOUT ME</span>
+        <h2 class="section-title">Who Am I?</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-card-3d" id="about-card">
+            <div class="profile-hexagon">
+              <div class="hex-inner">
+                <div class="hex-initials">HP</div>
+                <div class="hex-glow"></div>
+              </div>
+            </div>
+            <div class="floating-badge fb1">🎓 BIT, Sathyamangalam</div>
+            <div class="floating-badge fb2">💻 C · C++ · Java · Python</div>
+            <div class="floating-badge fb3">🔥 Firebase Developer</div>
+            <div class="orbit-ring ring1"></div>
+            <div class="orbit-ring ring2"></div>
+          </div>
+        </div>
+
+        <div class="about-text">
+          <p class="about-intro">
+            I'm <strong>Harish P</strong>, a passionate first-year B.E. Computer Science student
+            at Banari Amman Institute of Technology, driven by curiosity and a love
+            for building software that solves real problems.
+          </p>
+          <p>
+            My journey began with mastering the fundamentals of <strong>C & C++</strong> — developing
+            a solid grasp of arrays, memory management, and algorithmic thinking. I've since expanded
+            into <strong>Java</strong> and <strong>Python</strong>, and applied these skills to build
+            <strong>ChatSphere</strong>, a live real-time chat application powered by Firebase and
+            Google Authentication.
+          </p>
+          <p>
+            I believe in <strong>learning by building</strong>. Every project I take on is an
+            opportunity to understand technology more deeply — from backend logic and database design
+            to UI/UX and mobile deployment.
+          </p>
+
+          <div class="about-goals">
+            <div class="goal-item">
+              <div class="goal-icon">🎯</div>
+              <div class="goal-content">
+                <strong>Short-term</strong>
+                <span>Land an internship in software development & reach top levels on competitive coding platforms</span>
+              </div>
+            </div>
+            <div class="goal-item">
+              <div class="goal-icon">🚀</div>
+              <div class="goal-content">
+                <strong>Long-term</strong>
+                <span>Become a full-stack engineer at a product company — Google, Microsoft, or Amazon</span>
+              </div>
+            </div>
+            <div class="goal-item">
+              <div class="goal-icon">📚</div>
+              <div class="goal-content">
+                <strong>Currently Exploring</strong>
+                <span>Data Structures & Algorithms, System Design basics, Cloud (AWS), Android Development</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="about-info-grid">
+            <div class="info-item">
+              <span class="info-label">Location</span>
+              <span class="info-value">Gobichettipalayam, Erode, TN</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Status</span>
+              <span class="info-value">1st Year · B.E. CSE</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Batch</span>
+              <span class="info-value">2024 – 2028</span>
+            </div>
+            <div class="info-item">
+              <span class="info-label">Open To</span>
+              <span class="info-value">Internships · Projects · Collaboration</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ EDUCATION ═══════════════════ -->
+  <section id="education" class="section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// 02. EDUCATION</span>
+        <h2 class="section-title">Academic Background</h2>
+      </div>
+      <div class="edu-timeline">
+
+        <!-- Current -->
+        <div class="edu-card current">
+          <div class="edu-badge-status">Current</div>
+          <div class="edu-left">
+            <div class="edu-icon">🎓</div>
+            <div class="edu-connector"></div>
+          </div>
+          <div class="edu-right">
+            <div class="edu-year">2024 – 2028</div>
+            <h3 class="edu-degree">B.E. — Computer Science and Engineering</h3>
+            <p class="edu-college">Banari Amman Institute of Technology (BIT), Sathyamangalam</p>
+            <p class="edu-desc">Pursuing a comprehensive 4-year engineering degree with a focus on core computer science fundamentals, software engineering, data structures, algorithms, and emerging technologies.</p>
+            <div class="edu-highlights">
+              <span class="edu-tag">Data Structures</span>
+              <span class="edu-tag">OOP with Java</span>
+              <span class="edu-tag">Python Programming</span>
+              <span class="edu-tag">Database Management</span>
+              <span class="edu-tag">Operating Systems</span>
+              <span class="edu-tag">Computer Networks</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- School -->
+        <div class="edu-card">
+          <div class="edu-left">
+            <div class="edu-icon">📚</div>
+          </div>
+          <div class="edu-right">
+            <div class="edu-year">Completed 2024</div>
+            <h3 class="edu-degree">Higher Secondary Education (12th Grade)</h3>
+            <p class="edu-college">Tamil Nadu State Board</p>
+            <p class="edu-desc">Completed Class XII with a specialization in Computer Science. Strong foundation in Mathematics and logical reasoning which laid the groundwork for engineering studies.</p>
+            <div class="edu-highlights">
+              <span class="edu-tag">Computer Science</span>
+              <span class="edu-tag">Mathematics</span>
+              <span class="edu-tag">Physics</span>
+              <span class="edu-tag">Chemistry</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Currently Learning -->
+      <div class="learning-box">
+        <div class="learning-header">
+          <span class="learning-icon">⚡</span>
+          <h3>Currently Learning & Upskilling</h3>
+        </div>
+        <div class="learning-grid">
+          <div class="learning-item">
+            <div class="learning-progress-label">
+              <span>☁️ AWS Cloud Foundations</span>
+              <span class="prog-status in-progress">In Progress</span>
+            </div>
+            <div class="learning-bar-track"><div class="learning-bar" data-width="35"></div></div>
+          </div>
+          <div class="learning-item">
+            <div class="learning-progress-label">
+              <span>📱 Android Development (Capacitor)</span>
+              <span class="prog-status in-progress">In Progress</span>
+            </div>
+            <div class="learning-bar-track"><div class="learning-bar" data-width="45"></div></div>
+          </div>
+          <div class="learning-item">
+            <div class="learning-progress-label">
+              <span>🧮 Data Structures & Algorithms</span>
+              <span class="prog-status active">Active</span>
+            </div>
+            <div class="learning-bar-track"><div class="learning-bar" data-width="55"></div></div>
+          </div>
+          <div class="learning-item">
+            <div class="learning-progress-label">
+              <span>☕ Oracle Java Foundations</span>
+              <span class="prog-status planned">Planned</span>
+            </div>
+            <div class="learning-bar-track"><div class="learning-bar" data-width="20"></div></div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ═══════════════════ SKILLS ═══════════════════ -->
+  <section id="skills" class="section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// 03. SKILLS</span>
+        <h2 class="section-title">Technical Toolkit</h2>
+      </div>
+
+      <div class="skills-universe" id="skills-3d-container"></div>
+
+      <div class="skills-grid">
+
+        <div class="skill-category" data-delay="0">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">⚡</div>
+            <h3>Programming Languages</h3>
+          </div>
+          <div class="skill-bars">
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-bar-label">C</span>
+                <span class="skill-bar-percent">85%</span>
+              </div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="85"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-bar-label">Java</span>
+                <span class="skill-bar-percent">70%</span>
+              </div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="70"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-bar-label">Python</span>
+                <span class="skill-bar-percent">60%</span>
+              </div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="60"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-bar-label">C++</span>
+                <span class="skill-bar-percent">55%</span>
+              </div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="55"></div></div>
+            </div>
+            <div class="skill-bar-item">
+              <div class="skill-bar-header">
+                <span class="skill-bar-label">JavaScript</span>
+                <span class="skill-bar-percent">65%</span>
+              </div>
+              <div class="skill-bar-track"><div class="skill-bar-fill" data-width="65"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="100">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🔥</div>
+            <h3>Backend & Databases</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Firebase Realtime DB</span>
+            <span class="skill-tag">Firebase Auth</span>
+            <span class="skill-tag">Firebase FCM</span>
+            <span class="skill-tag">File Handling (C)</span>
+            <span class="skill-tag">Google OAuth</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="200">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🌐</div>
+            <h3>Web & App Development</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">HTML5</span>
+            <span class="skill-tag">CSS3</span>
+            <span class="skill-tag">JavaScript</span>
+            <span class="skill-tag">Capacitor (Android)</span>
+            <span class="skill-tag">Android Studio</span>
+            <span class="skill-tag">Responsive Design</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="300">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🧮</div>
+            <h3>CS Fundamentals</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Arrays & Loops</span>
+            <span class="skill-tag">Data Structures</span>
+            <span class="skill-tag">OOP Concepts</span>
+            <span class="skill-tag">Memory Management</span>
+            <span class="skill-tag">Algorithms</span>
+            <span class="skill-tag">Recursion</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="400">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">🤖</div>
+            <h3>Tools & AI</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">ChatGPT</span>
+            <span class="skill-tag">GitHub Copilot</span>
+            <span class="skill-tag">VS Code</span>
+            <span class="skill-tag">Git & GitHub</span>
+            <span class="skill-tag">Linux (Basics)</span>
+          </div>
+        </div>
+
+        <div class="skill-category" data-delay="500">
+          <div class="skill-cat-header">
+            <div class="skill-cat-icon">📊</div>
+            <h3>Aptitude & Soft Skills</h3>
+          </div>
+          <div class="skill-tags">
+            <span class="skill-tag">Quantitative Aptitude</span>
+            <span class="skill-tag">Logical Reasoning</span>
+            <span class="skill-tag">Team Collaboration</span>
+            <span class="skill-tag">Junior Mentoring</span>
+            <span class="skill-tag">Technical Communication</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══════════════════ PROJECTS ═══════════════════ -->
+  <section id="projects" class="section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// 04. PROJECTS</span>
+        <h2 class="section-title">What I've Built</h2>
+        <p class="section-subtitle">Real projects. Real users. Real impact.</p>
+      </div>
+      <div class="projects-grid">
+
+        <!-- Featured -->
+        <div class="project-card featured" data-tilt>
+          <div class="project-glow"></div>
+          <div class="project-number">01</div>
+          <div class="project-badge">Featured Project</div>
+          <div class="project-icon-3d">💬</div>
+          <h3 class="project-title">ChatSphere — Real-Time Social Chat App</h3>
+          <p class="project-desc">
+            A full-stack real-time messaging application modelled after WhatsApp, featuring Google Sign-In,
+            live message sync via Firebase Realtime Database, media sharing, typing indicators,
+            online/offline presence, and read receipts. Deployed as a Progressive Web App and
+            being ported to native Android using Capacitor.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>Real-time messaging with Firebase Realtime DB</span></div>
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>Google OAuth 2.0 Sign-In authentication</span></div>
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>Typing indicators, read receipts & online status</span></div>
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>Responsive WhatsApp-style UI · 50+ real users</span></div>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">HTML</span>
+            <span class="tech-pill">CSS</span>
+            <span class="tech-pill">JavaScript</span>
+            <span class="tech-pill">Firebase</span>
+            <span class="tech-pill">Google Auth</span>
+            <span class="tech-pill">Realtime DB</span>
+            <span class="tech-pill">FCM</span>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-tilt>
+          <div class="project-glow"></div>
+          <div class="project-number">02</div>
+          <div class="project-icon-3d">📱</div>
+          <h3 class="project-title">ChatSphere — Android App</h3>
+          <p class="project-desc">
+            Converting ChatSphere into a native Android app using Capacitor + Android Studio.
+            Adds native features: push notifications, camera & gallery access, offline caching,
+            and home screen installation.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>Web-to-native bridge via Capacitor</span></div>
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>APK build pipeline with Android Studio</span></div>
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>Native camera & push notification support</span></div>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">Capacitor</span>
+            <span class="tech-pill">Android Studio</span>
+            <span class="tech-pill">Java</span>
+            <span class="tech-pill">Firebase</span>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-tilt>
+          <div class="project-glow"></div>
+          <div class="project-number">03</div>
+          <div class="project-icon-3d">🗂️</div>
+          <h3 class="project-title">Student Record Management System</h3>
+          <p class="project-desc">
+            A console-based C program to manage student academic records — add, update, delete,
+            search and display records stored in files. Replaced manual paperwork for 50+ real users
+            and demonstrated skills in structured file I/O and modular C design.
+          </p>
+          <div class="project-highlights">
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>Full CRUD operations via file handling</span></div>
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>Used by 50+ real students & staff</span></div>
+            <div class="highlight-item"><span class="highlight-icon">✓</span><span>Modular, maintainable C codebase</span></div>
+          </div>
+          <div class="project-tech-stack">
+            <span class="tech-pill">C</span>
+            <span class="tech-pill">File I/O</span>
+            <span class="tech-pill">Data Structures</span>
+            <span class="tech-pill">CLI</span>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+
+  <!-- ═══════════════════ CONTACT ═══════════════════ -->
+  <section id="contact" class="section">
+    <div class="section-container">
+      <div class="section-header">
+        <span class="section-tag">// 06. CONTACT</span>
+        <h2 class="section-title">Get In Touch</h2>
+        <p class="section-subtitle">
+          I'm actively looking for <strong>internships</strong>, <strong>project collaborations</strong>,
+          and <strong>open-source contributions</strong>. Let's build something great together!
+        </p>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-card" id="email-card">
+            <div class="contact-icon">📧</div>
+            <div class="contact-details">
+              <span class="contact-label">Email</span>
+              <a href="mailto:harishp.cs24@bitsathy.ac.in" class="contact-value">harishp.cs24@bitsathy.ac.in</a>
+            </div>
+          </div>
+          <div class="contact-card" id="phone-card">
+            <div class="contact-icon">📱</div>
+            <div class="contact-details">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+919940915347" class="contact-value">+91 99409 15347</a>
+            </div>
+          </div>
+          <div class="contact-card" id="location-card">
+            <div class="contact-icon">📍</div>
+            <div class="contact-details">
+              <span class="contact-label">Location</span>
+              <span class="contact-value">Gobichettipalayam, Erode, Tamil Nadu</span>
+            </div>
+          </div>
+          <div class="contact-card" id="leetcode-card">
+            <div class="contact-icon">🏅</div>
+            <div class="contact-details">
+              <span class="contact-label">LeetCode</span>
+              <a href="https://leetcode.com/u/XF0uGl302b/" target="_blank" rel="noopener" class="contact-value">leetcode.com/u/XF0uGl302b</a>
+            </div>
+          </div>
+          <div class="contact-card" id="college-card">
+            <div class="contact-icon">🎓</div>
+            <div class="contact-details">
+              <span class="contact-label">Institution</span>
+              <span class="contact-value">BIT, Sathyamangalam · CSE Dept.</span>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form-wrapper">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="cf-name">Your Name</label>
+              <input type="text" id="cf-name" placeholder="John Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Your Email</label>
+              <input type="email" id="cf-email" placeholder="john@company.com" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-subject">Subject</label>
+              <input type="text" id="cf-subject" placeholder="Internship / Collaboration / Project" />
+            </div>
+            <div class="form-group">
+              <label for="cf-message">Message</label>
+              <textarea id="cf-message" rows="4" placeholder="Tell me about the opportunity or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <span class="btn-text">Send Message</span>
+              <span class="btn-icon">🚀</span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">HP<span class="dot">.</span></div>
+      <p class="footer-text">Designed & Built by <strong>Harish P</strong> &nbsp;·&nbsp; B.E. CSE Student, BIT 2024–2028</p>
+      <p class="footer-copy">© 2025 Harish P · Gobichettipalayam, Erode, Tamil Nadu</p>
+    </div>
+  </footer>
+
+  <a href="resume.pdf" target="_blank" class="resume-fab" id="resume-fab">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+    <span>Resume</span>
+  </a>
+
+  <button class="back-to-top" id="back-to-top" aria-label="Back to top">↑</button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+  
+  <script>
+    // Spotlight Effect for Education Cards
+    document.querySelectorAll('.edu-card').forEach(card => {
+      card.addEventListener('mousemove', e => {
+        const rect = card.getBoundingClientRect();
+        const x = e.clientX - rect.left;
+        const y = e.clientY - rect.top;
+        card.style.setProperty('--x', `${x}px`);
+        card.style.setProperty('--y', `${y}px`);
+      });
+    });
+  </script>
+</body>
+</html>
